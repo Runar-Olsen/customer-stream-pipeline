@@ -1,0 +1,16 @@
+# Python venv
+.venv/
+__pycache__/
+
+# Data layers
+data/raw_events/
+data/bronze/
+data/silver/
+data/gold/
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
